@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="logo.png" alt="The Empire Gym" width="110" />
-
-### The Empire Gym
+<img src="banner.png" alt="The Empire Gym: members, fees, renewals and reminders in one phone app" width="100%" />
 
 Members, fees, renewals and reminders for our gym, run from one phone app on the gym's own Google Sheet.
 
